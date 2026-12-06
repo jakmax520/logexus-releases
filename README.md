@@ -1,6 +1,6 @@
 <div align="center">
 
-![Logexus · AI 助手开放平台](images/promo-banner.png)
+![Logexus · AI 助手开放平台](https://jakmax520.github.io/logexus-releases/images/promo-banner.png)
 
 # Logexus · AI 助手开放平台
 
