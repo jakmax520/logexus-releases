@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" markdown="1">
 
 ![Logexus · AI 助手开放平台](https://jakmax520.github.io/logexus-releases/images/promo-banner.png)
 
@@ -168,7 +168,7 @@ Logexus 把 **AI 对话、任务执行、内容创作、技能管理、连接器
 
 ---
 
-<div align="center">
+<div align="center" markdown="1">
 
 **Logexus——想你所想，用你想用，让一切皆有可能！**
 
